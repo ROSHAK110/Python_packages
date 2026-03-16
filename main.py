@@ -1,1 +1,1 @@
-import sub_pkg.sub_pkg_2.module_2
+import sub_pkg.sub_pkg_2.module
